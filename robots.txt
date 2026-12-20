@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arnohoberg.com.br/sitemap.xml
+Sitemap: https://arnohoberg.com.br/tukahomeclub/sitemap.xml
